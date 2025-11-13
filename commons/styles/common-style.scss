@@ -1,0 +1,14 @@
+view,swiper,swiper-item {
+	box-sizing: border-box;
+}
+
+.pageBg {
+	min-height: 80vh;
+	background: 
+	linear-gradient(to bottom, transparent, #fff 400rpx),
+	linear-gradient(to right, #a8e6cf, #ffe4e1);
+}
+
+.loadingLayout {
+	padding: 30rpx 0;
+}
